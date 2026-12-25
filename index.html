@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Веб-викторина</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <!-- Экран вопроса -->
+    <section id="quizView">
+      <header class="head">
+        <h1>Веб-викторина</h1>
+        <div class="timer" id="timer" aria-label="Осталось секунд">15</div>
+      </header>
+
+      <div class="steps" id="steps" aria-hidden="true"></div>
+      <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+
+      <p class="counter" id="counter">Вопрос 1 из 5</p>
+      <h2 class="question" id="question"></h2>
+
+      <div class="options" id="options"></div>
+
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+      <button id="nextBtn" class="btn" hidden>Дальше</button>
+    </section>
+
+    <!-- Финальный экран -->
+    <section id="resultView" hidden>
+      <h1>Результат</h1>
+      <div class="score"><span id="points">0</span><small>баллов</small></div>
+      <p class="verdict" id="verdict"></p>
+      <p class="sub" id="sub"></p>
+      <ul class="review" id="review"></ul>
+      <button id="restartBtn" class="btn">Пройти заново</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
